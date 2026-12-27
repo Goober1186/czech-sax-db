@@ -1,3 +1,5 @@
+CREATE EXTENSION IF NOT EXISTS unaccent;
+
 CREATE TABLE composers (
   id          SERIAL PRIMARY KEY,
   name        TEXT NOT NULL UNIQUE,
