@@ -1,0 +1,410 @@
+[
+  {
+    "id": 28,
+    "title": "Tympanum. Trio for violin, soprano saxophone and piano",
+    "year": null,
+    "instrumentation": "Violin, Soprano Saxophone and Piano",
+    "saxophones": [
+      "soprano"
+    ],
+    "composer": "Alexej Fried",
+    "source_url": null
+  },
+  {
+    "id": 36,
+    "title": "Concerto for 4 saxophones and orchestra",
+    "year": null,
+    "instrumentation": "Four Saxophones and Orchestra",
+    "saxophones": [],
+    "composer": "Eduard Douša",
+    "source_url": null
+  },
+  {
+    "id": 38,
+    "title": "Suite danza for 4 saxophones and winds",
+    "year": null,
+    "instrumentation": "Four Saxophones and Winds",
+    "saxophones": [],
+    "composer": "František Domažlický",
+    "source_url": null
+  },
+  {
+    "id": 30,
+    "title": "Double concerto for clarinet, alto saxophone and orchestra",
+    "year": 2015,
+    "instrumentation": "Clarinet, Alto Saxophone and Orchestra",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Hanuš Bartoň",
+    "source_url": null
+  },
+  {
+    "id": 32,
+    "title": "Expectations and hopes",
+    "year": null,
+    "instrumentation": "Alto Saxophone and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Ivan Kurz",
+    "source_url": null
+  },
+  {
+    "id": 1,
+    "title": "Concerto for saxophone and orchestra",
+    "year": 1940,
+    "instrumentation": "Alto Saxophone and Orchestra",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jaromir Weinberger",
+    "source_url": "http://login.proxy.lib.uiowa.edu/login?url=https://www.proquest.com/dissertations-theses/reception-history-saxophone-between-1918-1942/docview/2013329871/se-2?accountid=14663"
+  },
+  {
+    "id": 2,
+    "title": "American Concertino for soprano saxophone and chamber orchestra",
+    "year": 2002,
+    "instrumentation": "Soprano Saxophone and Chamber Orchestra",
+    "saxophones": [
+      "soprano"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/16179-americke-concertino/"
+  },
+  {
+    "id": 4,
+    "title": "Concerto for saxophone and orchestra",
+    "year": 1980,
+    "instrumentation": "Alto Saxophone and Orchestra",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/1355-koncert-pro-saxofon-a-orchestr/"
+  },
+  {
+    "id": 3,
+    "title": "Elegie for Soprano Saxophone or Oboe and Piano",
+    "year": 1984,
+    "instrumentation": "Soprano Saxophone and Piano",
+    "saxophones": [
+      "soprano"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/19016-elegie/"
+  },
+  {
+    "id": 6,
+    "title": "Musica Capricciosa",
+    "year": null,
+    "instrumentation": "Alto Saxophone and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/15573-musica-capricciosa/"
+  },
+  {
+    "id": 7,
+    "title": "Partita",
+    "year": 1991,
+    "instrumentation": "Alto, Tenor, and Baritone Saxophone",
+    "saxophones": [
+      "alto",
+      "tenor",
+      "baritone"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/11062-partita/"
+  },
+  {
+    "id": 5,
+    "title": "Quintet for Saxophone and String Quartet",
+    "year": null,
+    "instrumentation": "Alto Saxophone and String Quartet",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/14599-kvintet-pro-saxofon-a-smyccove-kvarteto/"
+  },
+  {
+    "id": 9,
+    "title": "Saxophone Quartet",
+    "year": 1984,
+    "instrumentation": "Saxophone Quartet",
+    "saxophones": [],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/1954-saxofonovy-kvartet/"
+  },
+  {
+    "id": 10,
+    "title": "Sonata for Alto Saxophone and Piano",
+    "year": 1993,
+    "instrumentation": "Alto Saxophone and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/11060-sonata-for-alto-saxophone-and-piano/"
+  },
+  {
+    "id": 11,
+    "title": "Sonate for Oboe or Soprano Saxophone and Piano",
+    "year": 1989,
+    "instrumentation": "Soprano Saxophone and Piano",
+    "saxophones": [
+      "soprano"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/19019-sonata-pro-hoboj-nebo-sopranovy-saxofon-a-klavir/"
+  },
+  {
+    "id": 8,
+    "title": "Suite Rapsodica",
+    "year": null,
+    "instrumentation": "Alto Saxophone",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/11086-rapsodicka-suita/"
+  },
+  {
+    "id": 12,
+    "title": "Tre Pezzi for Saxophone and Piano",
+    "year": null,
+    "instrumentation": "Saxophone and Piano",
+    "saxophones": [],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/19159-tre-pezzi/"
+  },
+  {
+    "id": 13,
+    "title": "Trio Giocoso",
+    "year": null,
+    "instrumentation": "Alto Saxophone, Bassoon, and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Jindřich Feld",
+    "source_url": "https://www.musicbase.cz/compositions/11087-trio-giocoso/"
+  },
+  {
+    "id": 33,
+    "title": "Suite for four saxophones",
+    "year": null,
+    "instrumentation": "Four Saxophones",
+    "saxophones": [],
+    "composer": "Jiří Pauer",
+    "source_url": null
+  },
+  {
+    "id": 24,
+    "title": "Masks. Two pieces for saxophone and piano",
+    "year": null,
+    "instrumentation": "Saxophone and Piano",
+    "saxophones": [],
+    "composer": "Josef Páleníček",
+    "source_url": null
+  },
+  {
+    "id": 23,
+    "title": "Concerto for alto saxophone and Concert Band",
+    "year": null,
+    "instrumentation": "Alto Saxophone and Concert Band or Brass Band",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Karel Husa",
+    "source_url": null
+  },
+  {
+    "id": 40,
+    "title": "Élégie and Rondo for Alto Saxophone",
+    "year": 1960,
+    "instrumentation": "Alto Saxophone and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Karel Husa",
+    "source_url": "https://www.wisemusicclassical.com/work/50787/lgie-and-Rondo-for-Alto-Saxophone--Karel-Husa/"
+  },
+  {
+    "id": 14,
+    "title": "Postcard from Home for Alto Saxophone and Piano",
+    "year": null,
+    "instrumentation": "Alto Saxophone and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Karel Husa",
+    "source_url": null
+  },
+  {
+    "id": 39,
+    "title": "Transit. Concerto for 8 saxophones and percussion",
+    "year": null,
+    "instrumentation": "Eight Saxophones and Percussion",
+    "saxophones": [],
+    "composer": "Karel Odstrčil",
+    "source_url": null
+  },
+  {
+    "id": 37,
+    "title": "Small suite for oboe and 4 saxophones",
+    "year": null,
+    "instrumentation": "Oboe and Four Saxophones",
+    "saxophones": [],
+    "composer": "Libor Dřevikovský",
+    "source_url": null
+  },
+  {
+    "id": 22,
+    "title": "Sonata for soprano saxophone and harp",
+    "year": null,
+    "instrumentation": "Soprano Saxophone and Harp",
+    "saxophones": [
+      "soprano"
+    ],
+    "composer": "Libor Dřevikovský",
+    "source_url": null
+  },
+  {
+    "id": 17,
+    "title": "Suite for alto saxophone (clarinet) and piano",
+    "year": 1997,
+    "instrumentation": "Alto Saxophone (or Clarinet) and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Libor Dřevikovský",
+    "source_url": null
+  },
+  {
+    "id": 27,
+    "title": "Suite. Original version for saxophone and piano",
+    "year": null,
+    "instrumentation": "Saxophone and Piano",
+    "saxophones": [],
+    "composer": "Libor Dřevikovský",
+    "source_url": null
+  },
+  {
+    "id": 15,
+    "title": "Saxophone Quartet No. 1 \"Presidential\"",
+    "year": null,
+    "instrumentation": "Saxophone Quartet",
+    "saxophones": [],
+    "composer": "Lukáš Hurník",
+    "source_url": null
+  },
+  {
+    "id": 31,
+    "title": "Sonatina \"Czech\"",
+    "year": 1983,
+    "instrumentation": "Clarinet (or Alto Saxophone) and Piano",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Lukáš Matoušek",
+    "source_url": null
+  },
+  {
+    "id": 35,
+    "title": "Musica per quattro, for 4 saxophones",
+    "year": null,
+    "instrumentation": "Four Saxophones",
+    "saxophones": [],
+    "composer": "Michal Kosut",
+    "source_url": null
+  },
+  {
+    "id": 18,
+    "title": "Three movements for saxophone and piano",
+    "year": null,
+    "instrumentation": "Saxophone (or Clarinet) and Piano",
+    "saxophones": [],
+    "composer": "Milan Báchorek",
+    "source_url": null
+  },
+  {
+    "id": 21,
+    "title": "Albaribarisopten",
+    "year": 2006,
+    "instrumentation": "Saxophone Quartet",
+    "saxophones": [],
+    "composer": "Miloš Štědroň",
+    "source_url": null
+  },
+  {
+    "id": 16,
+    "title": "Saxophone Cry",
+    "year": 1968,
+    "instrumentation": "Alto Saxophone and Piano or Chamber Orchestra",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Otmar Mácha",
+    "source_url": null
+  },
+  {
+    "id": 20,
+    "title": "Unisono I for 4 saxophones",
+    "year": null,
+    "instrumentation": "Four Saxophones",
+    "saxophones": [],
+    "composer": "Pavel Zemek Novák",
+    "source_url": null
+  },
+  {
+    "id": 29,
+    "title": "Quartet",
+    "year": null,
+    "instrumentation": "Unconfirmed",
+    "saxophones": [],
+    "composer": "Rudolf Růžička",
+    "source_url": null
+  },
+  {
+    "id": 19,
+    "title": "Tell me quietly",
+    "year": null,
+    "instrumentation": "Baritone Saxophone",
+    "saxophones": [
+      "baritone"
+    ],
+    "composer": "Václav Pokorný",
+    "source_url": null
+  },
+  {
+    "id": 25,
+    "title": "Prague Variations 88, for saxophone, trumpet and orchestra",
+    "year": null,
+    "instrumentation": "Saxophone, Trumpet and Orchestra",
+    "saxophones": [],
+    "composer": "Václav Zahradník",
+    "source_url": null
+  },
+  {
+    "id": 26,
+    "title": "Saxomania",
+    "year": null,
+    "instrumentation": "Alto Saxophone",
+    "saxophones": [
+      "alto"
+    ],
+    "composer": "Zbyněk Matějů",
+    "source_url": null
+  },
+  {
+    "id": 34,
+    "title": "Rondo for 4 saxophones",
+    "year": null,
+    "instrumentation": "Four Saxophones",
+    "saxophones": [],
+    "composer": "Zdeněk Lukáš",
+    "source_url": null
+  }
+]
