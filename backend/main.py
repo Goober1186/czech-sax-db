@@ -12,11 +12,14 @@ DATABASE_URL = os.environ["DATABASE_URL"]
 app = FastAPI()
 
 @app.get("/api/works")
-def get_works():
+def get_works(q: str = ""):
+    term = f"%{q.strip()}%"
     with psycopg.connect(DATABASE_URL, row_factory=dict_row) as conn:
         return conn.execute(
             """SELECT w.id, w.title, c.name AS composer
                FROM works w
                LEFT JOIN composers c ON c.id = w.composer_id
-               ORDER BY c.name, w.title"""
+               WHERE w.title ILIKE %s OR c.name ILIKE %s
+               ORDER BY c.name, w.title""",
+            (term, term),
         ).fetchall()
