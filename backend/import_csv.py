@@ -39,7 +39,7 @@ with psycopg.connect(os.environ["DATABASE_URL"]) as conn:
                    instrumentation, saxophones, score_url)
                VALUES (%s, %s, %s, %s, %s, %s) RETURNING id""",
             (composer_id, row["Piece Name"], row["Composition Date"] or None,
-             instruments, saxes, row["Link to score"] or None),
+             instruments, saxes, row.get("Link to score") or None),
         ).fetchone()[0]
 
         if row["Source"]:

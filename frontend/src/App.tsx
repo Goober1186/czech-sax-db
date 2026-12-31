@@ -15,6 +15,13 @@ type Work = {
 const plain = (s: string) =>
   s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
+const isChamber = (instrumentation: string) =>
+  /quartet|saxophones|chamber ensemble|,/i.test(instrumentation) &&
+  !/orchestra|concert band/i.test(instrumentation);
+
+const isQuartet = (instrumentation: string) =>
+  /^((satb )?saxophone quartet|four saxophones)$/i.test(instrumentation.trim());
+
 export default function App() {
   const [query, setQuery] = useState("");
   const [sax, setSax] = useState("");
@@ -27,12 +34,21 @@ export default function App() {
       .catch(console.error);
   }, []);
 
-  const works = all.filter(
-    (w) =>
-      plain(`${w.title} ${w.composer ?? ""} ${w.instrumentation}`).includes(
-        plain(query.trim())
-      ) && (!sax || w.saxophones?.includes(sax))
-  );
+  const works = all.filter((w) => {
+  const matchesText = plain(
+    `${w.title} ${w.composer ?? ""} ${w.instrumentation}`
+  ).includes(plain(query.trim()));
+
+  const matchesType =
+    !sax ||
+    (sax === "quartet"
+      ? isQuartet(w.instrumentation)
+      : sax === "other-chamber"
+        ? isChamber(w.instrumentation) && !isQuartet(w.instrumentation)
+        : w.saxophones?.includes(sax));
+
+  return matchesText && matchesType;
+});
 
   return (
     <main>
@@ -53,11 +69,13 @@ export default function App() {
           onChange={(e) => setSax(e.target.value)}
           aria-label="Saxophone type"
         >
-          <option value="">All saxophones</option>
+          <option value="">All Instrumentations</option>
           <option value="soprano">Soprano</option>
           <option value="alto">Alto</option>
           <option value="tenor">Tenor</option>
           <option value="baritone">Baritone</option>
+          <option value="quartet">Quartet</option>
+          <option value="other-chamber"> Other chamber ensembels</option>
         </select>
       </div>
 
